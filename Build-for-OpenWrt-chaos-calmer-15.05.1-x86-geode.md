@@ -11,5 +11,5 @@ $ ./configure --host=i486-openwrt-linux
 
 $ make
 
-$ i486-openwrt-linux-strip fping
+$ i486-openwrt-linux-strip src/fping
 ```
