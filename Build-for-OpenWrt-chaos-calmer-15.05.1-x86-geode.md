@@ -1,5 +1,5 @@
 ### 1. Setup toolchain
-* https://github.com/leesy24/dialog-1.3-20190211/wiki/Setup-OpenWrt-toolchain
+* https://github.com/leesy24/dialog-1.3-20190211/wiki/Setup-toolchain-for-OpenWrt-chaos-calmer-15.05.1-x86-geode
 
 ### 2. Build
 ```
