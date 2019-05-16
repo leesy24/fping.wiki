@@ -11,5 +11,5 @@ $ ./configure --host=x86_64-openwrt-linux
 
 $ make
 
-$ x86_64-openwrt-linux-strip fping
+$ x86_64-openwrt-linux-strip src/fping
 ```
